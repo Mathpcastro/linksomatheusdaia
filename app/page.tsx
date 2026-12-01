@@ -21,7 +21,7 @@ export default function Home() {
         </section>
 
         <section className="links" aria-label="Links de @omatheusdaia">
-          <div className="links-heading"><span>ONDE ME ENCONTRAR</span><span>01 — 05</span></div>
+          <div className="links-heading"><span>ONDE ME ENCONTRAR</span><span>01 — {String(links.length).padStart(2, "0")}</span></div>
           <div className="links-list">{links.map((item) => <LinkCard key={item.href} item={item} />)}</div>
           <p className="links-note">Ideias, ferramentas e pessoas no mesmo lugar. Escolha por onde começar.</p>
         </section>
