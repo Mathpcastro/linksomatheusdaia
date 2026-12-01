@@ -2,7 +2,7 @@ export type LinkItem = {
   name: string;
   description: string;
   href: string;
-  logo: "comunidade" | "carrossell" | "videosell" | "whatsapp" | "youtube";
+  logo: "comunidade" | "carrossell" | "videosell" | "operacao" | "whatsapp" | "youtube";
   category: string;
 };
 
@@ -27,6 +27,13 @@ export const links: LinkItem[] = [
     href: "https://carrosseisquevendem.com.br/videosell",
     logo: "videosell",
     category: "VÍDEOS COM IA",
+  },
+  {
+    name: "Operação 6 em 1 - Grok Bot e OpenBot",
+    description: "Uma equipe de marketing inteira em 6 bots prontos.",
+    href: "https://carrosseisquevendem.com.br/grokbot",
+    logo: "operacao",
+    category: "EQUIPE DE BOTS",
   },
   {
     name: "Contato para projetos personalizados",
