@@ -2,7 +2,7 @@ export type LinkItem = {
   name: string;
   description: string;
   href: string;
-  logo: "comunidade" | "carrossell" | "videosell" | "operacao" | "whatsapp" | "youtube";
+  logo: "comunidade" | "carrossell" | "videosell" | "operacao" | "ilimita" | "whatsapp" | "youtube";
   category: string;
 };
 
@@ -34,6 +34,13 @@ export const links: LinkItem[] = [
     href: "https://carrosseisquevendem.com.br/grokbot?utm_source=instagram&utm_medium=organic&utm_campaign=operacao-6-em-1&utm_content=link-na-bio",
     logo: "operacao",
     category: "EQUIPE DE BOTS",
+  },
+  {
+    name: "Ilimita - IA sem censura",
+    description: "Copies, páginas e código que outras IAs se recusam a fazer.",
+    href: "https://ilimita.pro/?utm_source=instagram&utm_medium=organic&utm_campaign=ilimita&utm_content=link-na-bio",
+    logo: "ilimita",
+    category: "IA SEM CENSURA",
   },
   {
     name: "Contato para projetos personalizados",
